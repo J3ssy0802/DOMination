@@ -1,0 +1,43 @@
+#quiz-container, #score-container {
+    width: 50%;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #000;
+    border-radius: 10px;
+    background-color: #bee9f9;
+    font-family: Arial, sans-serif;
+}
+
+.hidden {
+    display: none;
+}
+
+.options-button {
+    width: auto;
+    padding: 5px;
+    font-size: 16px;
+    margin: 5px auto;
+    cursor: pointer;
+}
+
+#question-container, #options-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+#restart-button, #next-button {
+    width: 150px;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 1px solid #000;
+    border-radius: 5px;
+    background-color: #ffb703;
+}
